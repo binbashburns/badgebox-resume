@@ -37,7 +37,7 @@ Fork this repo, plug in your Credly account, customize the content, and you’ll
 
 You’ll need:
 
-- [.NET SDK 9.0+](https://dotnet.microsoft.com/en-us/download/dotnet/9.0)
+- [.NET SDK 10.0+](https://dotnet.microsoft.com/en-us/download/dotnet/10.0)
 - Ruby 3.x and `bundler` (for Jekyll)
 
 Use your OS’s standard installers or package manager (Homebrew on macOS, apt on Ubuntu, etc.). Once Ruby is installed, add Bundler:
